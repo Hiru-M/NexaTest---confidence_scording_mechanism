@@ -98,9 +98,9 @@ python -m venv venv
 
 ## Usage Notes
 
-# LLM calls can be enabled/disabled using a flag in llm/generator.py
-# Semantic model is cached to improve UI performance
-# SQLite database stores past confidence evaluations
+ LLM calls can be enabled/disabled using a flag in llm/generator.py
+ Semantic model is cached to improve UI performance
+SQLite database stores past confidence evaluations
 
 
 
